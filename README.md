@@ -68,7 +68,7 @@ EVE反应排产分析/
 **成本与目标：**
 
 ```text
-SCI 初始 0.41%，SCC 4%，f = 0 → k = 4.41%
+每个星系 `s_s` 从 ESI 取（示例 0.41%），SCC 4%，f = 0 → k = 4.41%
 EIV_total = Σ（所有反应作业的 ME0 基础材料 × ESI adjusted_price）
 作业税     = EIV_total × k
 运输费     = 趟数 × 2e

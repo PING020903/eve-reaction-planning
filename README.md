@@ -50,13 +50,15 @@ EVE反应排产分析/
 
 **低安三系统 Athanor**（克洛诺斯、海神、海军凤凰、盖亚、狂徒、埃拉兹）：
 
-- 3 个星系：Composite / Hybrid / Biochemical 各 1 座 Athanor；
-- 每座 1 角色 10 线，T1 时间效率插 → **TE 38%，ME 0**；
+- 候选星系由用户给定，**高安（`sec≥0.5`）不能反应，直接排除**；
+- 示例 3 个星系：Composite / Hybrid / Biochemical 各 1 座 Athanor；
+- 每座 1 角色 10 线，T1 时间效率插 → **TE 38%（低安）/ 42%（00·WH），ME 0**；
 - 登录间隔 20h、2h/天、4h 窗口；按配方最小技能。
 
 **00 两系统 Tatara**（夜神、俄洛巴斯）：
 
-- 2 个星系各 1 座 Tatara，三个反应服务模块都装；
+- 候选集同样由用户给定，排除高安；
+- 示例 2 个星系各 1 座 Tatara，三个反应服务模块都装；
 - 每座 1 件 T1 L-Set Reactor Efficiency I → **TE 56.5%，ME 4.2%**；
 - 3 角色按 2+1 分配：A 20 线、B 10 线，共 30 线。
 
@@ -68,7 +70,7 @@ EVE反应排产分析/
 **成本与目标：**
 
 ```text
-每个星系 `s_s` 从 ESI 取（示例 0.41%），SCC 4%，f = 0 → k = 4.41%
+每个星系 `s_s` 从 ESI 取（示例 0.41%），SCC 4%，f = 0 → `k_s = s_s + 0.04 + f_s`
 EIV_total = Σ（所有反应作业的 ME0 基础材料 × ESI adjusted_price）
 作业税     = EIV_total × k
 运输费     = 趟数 × 2e
